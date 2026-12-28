@@ -11,7 +11,7 @@ SOURCES = [
     ("uniq-teleguide", "http://www.teleguide.info/download/new3/xmltv.xml.gz"),
     ("gabbarit-backup", "https://gabbarit.epg.one/epg_1.xml.gz"),
     # Runigma IPTV XMLTV includes dedicated KBC and VeleS channel lineups.
-    ("runigma-iptv", "https://runigma.com.ua/EPG/IPTV/epg-iptv.xml.gz"),
+    ("runigma-iptv", "http://runigma.com.ua/EPG/IPTV/epg-iptv.xml.gz"),
 ]
 # Public XMLTV feeds for cinema-channel lineups. Minimax uses its published MM/MS feed.
 # epg.drm-play.com is a catalogue/status viewer, not an XMLTV download host.
