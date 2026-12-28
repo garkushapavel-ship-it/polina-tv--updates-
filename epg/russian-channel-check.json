@@ -2,10 +2,10 @@
   "playlistUrl": "https://raw.githubusercontent.com/ngrch/iptv/main/ru.m3u",
   "feedUrl": "https://raw.githubusercontent.com/garkushapavel-ship-it/polina-tv--updates-/main/epg/polina_epg.xml.gz",
   "playlistChannelCount": 798,
-  "matchedChannelCount": 325,
-  "unmatchedChannelCount": 473,
-  "channelsWithPrograms": 324,
-  "channelsWithoutPrograms": 1,
+  "matchedChannelCount": 384,
+  "unmatchedChannelCount": 414,
+  "channelsWithPrograms": 370,
+  "channelsWithoutPrograms": 14,
   "channels": [
     {
       "name": "Первый",
@@ -15,7 +15,7 @@
       "xmltvIds": [
         "pervy"
       ],
-      "programmeCount": 94
+      "programmeCount": 144
     },
     {
       "name": "Первый -1",
@@ -25,7 +25,7 @@
       "xmltvIds": [
         "pervy-mn1"
       ],
-      "programmeCount": 58
+      "programmeCount": 132
     },
     {
       "name": "Первый +1",
@@ -35,7 +35,7 @@
       "xmltvIds": [
         "pervy-pl1"
       ],
-      "programmeCount": 65
+      "programmeCount": 138
     },
     {
       "name": "Первый +2",
@@ -45,7 +45,7 @@
       "xmltvIds": [
         "pervy-pl2"
       ],
-      "programmeCount": 101
+      "programmeCount": 145
     },
     {
       "name": "Первый +3",
@@ -55,7 +55,7 @@
       "xmltvIds": [
         "pervy-pl3"
       ],
-      "programmeCount": 66
+      "programmeCount": 133
     },
     {
       "name": "Первый +4",
@@ -65,7 +65,7 @@
       "xmltvIds": [
         "pervy-pl4"
       ],
-      "programmeCount": 72
+      "programmeCount": 107
     },
     {
       "name": "Первый +5",
@@ -75,7 +75,7 @@
       "xmltvIds": [
         "pervy-pl5"
       ],
-      "programmeCount": 66
+      "programmeCount": 134
     },
     {
       "name": "Первый +6",
@@ -85,7 +85,7 @@
       "xmltvIds": [
         "pervy-pl6"
       ],
-      "programmeCount": 96
+      "programmeCount": 135
     },
     {
       "name": "Первый +8",
@@ -95,7 +95,7 @@
       "xmltvIds": [
         "pervy-pl8"
       ],
-      "programmeCount": 59
+      "programmeCount": 124
     },
     {
       "name": "Россия 1",
@@ -105,7 +105,7 @@
       "xmltvIds": [
         "rossia1"
       ],
-      "programmeCount": 52
+      "programmeCount": 80
     },
     {
       "name": "Россия 1 -1",
@@ -115,7 +115,7 @@
       "xmltvIds": [
         "rossia1-m1"
       ],
-      "programmeCount": 33
+      "programmeCount": 54
     },
     {
       "name": "Россия 1 +1",
@@ -125,7 +125,7 @@
       "xmltvIds": [
         "rossia1-pl1"
       ],
-      "programmeCount": 33
+      "programmeCount": 86
     },
     {
       "name": "Россия 1 +2",
@@ -135,7 +135,7 @@
       "xmltvIds": [
         "rossia1-pl2"
       ],
-      "programmeCount": 56
+      "programmeCount": 88
     },
     {
       "name": "Россия 1 +3",
@@ -145,7 +145,7 @@
       "xmltvIds": [
         "rossia1-pl3"
       ],
-      "programmeCount": 34
+      "programmeCount": 87
     },
     {
       "name": "Россия 1 +4",
@@ -155,7 +155,7 @@
       "xmltvIds": [
         "rossia1-pl4"
       ],
-      "programmeCount": 57
+      "programmeCount": 92
     },
     {
       "name": "Россия 1 +5",
@@ -165,7 +165,7 @@
       "xmltvIds": [
         "rossia1-pl5"
       ],
-      "programmeCount": 32
+      "programmeCount": 86
     },
     {
       "name": "Матч!",
@@ -175,7 +175,7 @@
       "xmltvIds": [
         "match-tv"
       ],
-      "programmeCount": 203
+      "programmeCount": 321
     },
     {
       "name": "НТВ",
@@ -185,7 +185,7 @@
       "xmltvIds": [
         "ntv"
       ],
-      "programmeCount": 92
+      "programmeCount": 163
     },
     {
       "name": "НТВ +1",
@@ -195,7 +195,7 @@
       "xmltvIds": [
         "ntv-pl1"
       ],
-      "programmeCount": 69
+      "programmeCount": 267
     },
     {
       "name": "НТВ +2",
@@ -205,7 +205,7 @@
       "xmltvIds": [
         "ntv-pl2"
       ],
-      "programmeCount": 77
+      "programmeCount": 143
     },
     {
       "name": "НТВ +4",
@@ -215,7 +215,7 @@
       "xmltvIds": [
         "ntv-pl4"
       ],
-      "programmeCount": 94
+      "programmeCount": 194
     },
     {
       "name": "НТВ +7",
@@ -225,7 +225,7 @@
       "xmltvIds": [
         "ntv-pl7"
       ],
-      "programmeCount": 57
+      "programmeCount": 153
     },
     {
       "name": "Пятый",
@@ -235,7 +235,7 @@
       "xmltvIds": [
         "5kanal-ru"
       ],
-      "programmeCount": 107
+      "programmeCount": 162
     },
     {
       "name": "Пятый +2",
@@ -245,7 +245,7 @@
       "xmltvIds": [
         "5kanal-ru-pl2"
       ],
-      "programmeCount": 109
+      "programmeCount": 164
     },
     {
       "name": "Пятый +4",
@@ -255,7 +255,7 @@
       "xmltvIds": [
         "5kanal-ru-pl4"
       ],
-      "programmeCount": 108
+      "programmeCount": 161
     },
     {
       "name": "Пятый +7",
@@ -265,7 +265,7 @@
       "xmltvIds": [
         "5kanal-ru-pl7"
       ],
-      "programmeCount": 107
+      "programmeCount": 159
     },
     {
       "name": "Россия К",
@@ -275,7 +275,7 @@
       "xmltvIds": [
         "kultura"
       ],
-      "programmeCount": 125
+      "programmeCount": 334
     },
     {
       "name": "Россия К +2",
@@ -285,7 +285,7 @@
       "xmltvIds": [
         "kultura-pl2"
       ],
-      "programmeCount": 93
+      "programmeCount": 190
     },
     {
       "name": "Россия К +4",
@@ -295,7 +295,7 @@
       "xmltvIds": [
         "kultura-pl4"
       ],
-      "programmeCount": 59
+      "programmeCount": 210
     },
     {
       "name": "Россия К +7",
@@ -305,7 +305,7 @@
       "xmltvIds": [
         "kultura-pl7"
       ],
-      "programmeCount": 61
+      "programmeCount": 218
     },
     {
       "name": "Россия 24",
@@ -315,7 +315,7 @@
       "xmltvIds": [
         "rossia-24"
       ],
-      "programmeCount": 151
+      "programmeCount": 224
     },
     {
       "name": "Карусель",
@@ -325,7 +325,7 @@
       "xmltvIds": [
         "karusel"
       ],
-      "programmeCount": 220
+      "programmeCount": 426
     },
     {
       "name": "Карусель +2",
@@ -335,7 +335,7 @@
       "xmltvIds": [
         "karusel-pl2"
       ],
-      "programmeCount": 128
+      "programmeCount": 308
     },
     {
       "name": "Карусель +4",
@@ -345,7 +345,7 @@
       "xmltvIds": [
         "karusel-pl4"
       ],
-      "programmeCount": 113
+      "programmeCount": 285
     },
     {
       "name": "Карусель +7",
@@ -355,7 +355,7 @@
       "xmltvIds": [
         "karusel-pl7"
       ],
-      "programmeCount": 94
+      "programmeCount": 269
     },
     {
       "name": "ОТР",
@@ -365,7 +365,7 @@
       "xmltvIds": [
         "otr"
       ],
-      "programmeCount": 87
+      "programmeCount": 240
     },
     {
       "name": "ТВ Центр",
@@ -375,7 +375,7 @@
       "xmltvIds": [
         "tvcentr"
       ],
-      "programmeCount": 97
+      "programmeCount": 291
     },
     {
       "name": "ТВ Центр +2",
@@ -385,7 +385,7 @@
       "xmltvIds": [
         "tvcentr-pl2"
       ],
-      "programmeCount": 97
+      "programmeCount": 225
     },
     {
       "name": "ТВ Центр +4",
@@ -395,7 +395,7 @@
       "xmltvIds": [
         "tvcentr-pl4"
       ],
-      "programmeCount": 98
+      "programmeCount": 223
     },
     {
       "name": "ТВ Центр +7",
@@ -405,7 +405,7 @@
       "xmltvIds": [
         "tvcentr-pl7"
       ],
-      "programmeCount": 99
+      "programmeCount": 222
     },
     {
       "name": "РЕН ТВ",
@@ -415,7 +415,7 @@
       "xmltvIds": [
         "rentv"
       ],
-      "programmeCount": 75
+      "programmeCount": 253
     },
     {
       "name": "РЕН ТВ +2",
@@ -425,7 +425,7 @@
       "xmltvIds": [
         "rentv-pl2"
       ],
-      "programmeCount": 77
+      "programmeCount": 254
     },
     {
       "name": "РЕН ТВ +4",
@@ -435,7 +435,7 @@
       "xmltvIds": [
         "rentv-pl4"
       ],
-      "programmeCount": 76
+      "programmeCount": 252
     },
     {
       "name": "РЕН ТВ +7",
@@ -445,7 +445,7 @@
       "xmltvIds": [
         "rentv-pl7"
       ],
-      "programmeCount": 72
+      "programmeCount": 245
     },
     {
       "name": "Спас",
@@ -455,7 +455,7 @@
       "xmltvIds": [
         "spas"
       ],
-      "programmeCount": 152
+      "programmeCount": 369
     },
     {
       "name": "Спас +2",
@@ -465,7 +465,7 @@
       "xmltvIds": [
         "spas-pl2"
       ],
-      "programmeCount": 66
+      "programmeCount": 126
     },
     {
       "name": "Спас +7",
@@ -475,7 +475,7 @@
       "xmltvIds": [
         "spas-pl7"
       ],
-      "programmeCount": 64
+      "programmeCount": 86
     },
     {
       "name": "СТС",
@@ -485,7 +485,7 @@
       "xmltvIds": [
         "sts"
       ],
-      "programmeCount": 61
+      "programmeCount": 128
     },
     {
       "name": "СТС +2",
@@ -495,7 +495,7 @@
       "xmltvIds": [
         "sts-pl2"
       ],
-      "programmeCount": 60
+      "programmeCount": 95
     },
     {
       "name": "СТС +4",
@@ -505,7 +505,7 @@
       "xmltvIds": [
         "sts-pl4"
       ],
-      "programmeCount": 60
+      "programmeCount": 129
     },
     {
       "name": "СТС +7",
@@ -515,7 +515,7 @@
       "xmltvIds": [
         "sts-pl7"
       ],
-      "programmeCount": 56
+      "programmeCount": 122
     },
     {
       "name": "Домашний",
@@ -525,7 +525,7 @@
       "xmltvIds": [
         "domashny"
       ],
-      "programmeCount": 127
+      "programmeCount": 180
     },
     {
       "name": "Домашний +2",
@@ -535,7 +535,7 @@
       "xmltvIds": [
         "domashny-pl2"
       ],
-      "programmeCount": 129
+      "programmeCount": 183
     },
     {
       "name": "Домашний +4",
@@ -545,7 +545,7 @@
       "xmltvIds": [
         "domashny-pl4"
       ],
-      "programmeCount": 132
+      "programmeCount": 184
     },
     {
       "name": "Домашний +7",
@@ -555,7 +555,7 @@
       "xmltvIds": [
         "domashny-pl7"
       ],
-      "programmeCount": 94
+      "programmeCount": 173
     },
     {
       "name": "ТВ3",
@@ -565,7 +565,7 @@
       "xmltvIds": [
         "tv3-ru"
       ],
-      "programmeCount": 348
+      "programmeCount": 405
     },
     {
       "name": "ТВ3 +2",
@@ -575,7 +575,7 @@
       "xmltvIds": [
         "tv3-ru-pl2"
       ],
-      "programmeCount": 84
+      "programmeCount": 181
     },
     {
       "name": "ТВ3 +4",
@@ -585,7 +585,7 @@
       "xmltvIds": [
         "tv3-ru-pl4"
       ],
-      "programmeCount": 86
+      "programmeCount": 183
     },
     {
       "name": "ТВ3 +7",
@@ -595,7 +595,7 @@
       "xmltvIds": [
         "tv3-ru-pl7"
       ],
-      "programmeCount": 86
+      "programmeCount": 176
     },
     {
       "name": "Пятница",
@@ -605,7 +605,7 @@
       "xmltvIds": [
         "piatnica"
       ],
-      "programmeCount": 126
+      "programmeCount": 163
     },
     {
       "name": "Пятница +2",
@@ -615,7 +615,7 @@
       "xmltvIds": [
         "piatnica-pl2"
       ],
-      "programmeCount": 122
+      "programmeCount": 158
     },
     {
       "name": "Пятница +4",
@@ -625,7 +625,7 @@
       "xmltvIds": [
         "piatnica-pl4"
       ],
-      "programmeCount": 120
+      "programmeCount": 156
     },
     {
       "name": "Пятница +7",
@@ -635,7 +635,7 @@
       "xmltvIds": [
         "piatnica-pl7"
       ],
-      "programmeCount": 112
+      "programmeCount": 146
     },
     {
       "name": "Звезда",
@@ -645,7 +645,7 @@
       "xmltvIds": [
         "zvezda"
       ],
-      "programmeCount": 78
+      "programmeCount": 240
     },
     {
       "name": "Звезда +2",
@@ -655,7 +655,7 @@
       "xmltvIds": [
         "zvezda-pl2"
       ],
-      "programmeCount": 94
+      "programmeCount": 212
     },
     {
       "name": "Звезда +4",
@@ -665,7 +665,7 @@
       "xmltvIds": [
         "zvezda-pl4"
       ],
-      "programmeCount": 84
+      "programmeCount": 193
     },
     {
       "name": "Звезда +7",
@@ -675,7 +675,7 @@
       "xmltvIds": [
         "zvezda-pl7"
       ],
-      "programmeCount": 87
+      "programmeCount": 262
     },
     {
       "name": "Мир",
@@ -685,7 +685,7 @@
       "xmltvIds": [
         "mir"
       ],
-      "programmeCount": 126
+      "programmeCount": 314
     },
     {
       "name": "Мир +2",
@@ -695,7 +695,7 @@
       "xmltvIds": [
         "mir-pl2"
       ],
-      "programmeCount": 59
+      "programmeCount": 159
     },
     {
       "name": "Мир +4",
@@ -705,7 +705,7 @@
       "xmltvIds": [
         "mir-pl4"
       ],
-      "programmeCount": 57
+      "programmeCount": 169
     },
     {
       "name": "Мир +7",
@@ -715,7 +715,7 @@
       "xmltvIds": [
         "mir-pl7"
       ],
-      "programmeCount": 58
+      "programmeCount": 110
     },
     {
       "name": "ТНТ",
@@ -725,7 +725,7 @@
       "xmltvIds": [
         "tnt"
       ],
-      "programmeCount": 106
+      "programmeCount": 244
     },
     {
       "name": "ТНТ +2",
@@ -735,7 +735,7 @@
       "xmltvIds": [
         "tnt-pl2"
       ],
-      "programmeCount": 110
+      "programmeCount": 243
     },
     {
       "name": "ТНТ +4",
@@ -745,7 +745,7 @@
       "xmltvIds": [
         "tnt-pl4"
       ],
-      "programmeCount": 112
+      "programmeCount": 183
     },
     {
       "name": "ТНТ +7",
@@ -755,7 +755,7 @@
       "xmltvIds": [
         "tnt-pl7"
       ],
-      "programmeCount": 113
+      "programmeCount": 395
     },
     {
       "name": "Муз ТВ",
@@ -765,7 +765,7 @@
       "xmltvIds": [
         "muztv"
       ],
-      "programmeCount": 83
+      "programmeCount": 126
     },
     {
       "name": "Муз ТВ +2",
@@ -775,7 +775,7 @@
       "xmltvIds": [
         "muztv-pl2"
       ],
-      "programmeCount": 54
+      "programmeCount": 121
     },
     {
       "name": "Муз ТВ +4",
@@ -785,7 +785,7 @@
       "xmltvIds": [
         "muztv-pl4"
       ],
-      "programmeCount": 53
+      "programmeCount": 119
     },
     {
       "name": "Муз ТВ +7",
@@ -795,7 +795,7 @@
       "xmltvIds": [
         "muztv-pl7"
       ],
-      "programmeCount": 53
+      "programmeCount": 120
     },
     {
       "name": "Мосфильм Золотая коллекция",
@@ -805,7 +805,7 @@
       "xmltvIds": [
         "mosfilm"
       ],
-      "programmeCount": 83
+      "programmeCount": 232
     },
     {
       "name": "Победа",
@@ -815,7 +815,7 @@
       "xmltvIds": [
         "pobeda"
       ],
-      "programmeCount": 99
+      "programmeCount": 141
     },
     {
       "name": "Москва Доверие",
@@ -825,7 +825,7 @@
       "xmltvIds": [
         "doverie"
       ],
-      "programmeCount": 138
+      "programmeCount": 202
     },
     {
       "name": "Дом Кино",
@@ -835,7 +835,7 @@
       "xmltvIds": [
         "domkino"
       ],
-      "programmeCount": 110
+      "programmeCount": 188
     },
     {
       "name": "Viju TV1000",
@@ -845,7 +845,7 @@
       "xmltvIds": [
         "tv1000"
       ],
-      "programmeCount": 57
+      "programmeCount": 185
     },
     {
       "name": "Viju TV1000 Русское",
@@ -855,7 +855,7 @@
       "xmltvIds": [
         "tv1000-russkoe-kino"
       ],
-      "programmeCount": 85
+      "programmeCount": 265
     },
     {
       "name": "Viju TV1000 Action",
@@ -865,7 +865,7 @@
       "xmltvIds": [
         "tv1000-action"
       ],
-      "programmeCount": 63
+      "programmeCount": 182
     },
     {
       "name": "Viju Nature",
@@ -875,7 +875,7 @@
       "xmltvIds": [
         "viasat-nature"
       ],
-      "programmeCount": 293
+      "programmeCount": 545
     },
     {
       "name": "Viju History",
@@ -885,7 +885,7 @@
       "xmltvIds": [
         "viasat-history"
       ],
-      "programmeCount": 269
+      "programmeCount": 510
     },
     {
       "name": "Кинопремьера",
@@ -895,7 +895,7 @@
       "xmltvIds": [
         "kinopremiera-hd"
       ],
-      "programmeCount": 135
+      "programmeCount": 159
     },
     {
       "name": "Мужское кино",
@@ -905,7 +905,7 @@
       "xmltvIds": [
         "muzhskoe-kino"
       ],
-      "programmeCount": 126
+      "programmeCount": 236
     },
     {
       "name": "OVAA",
@@ -921,9 +921,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "987",
         "kinosemiya"
       ],
-      "programmeCount": 148
+      "programmeCount": 189
     },
     {
       "name": "Киноман",
@@ -931,9 +932,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2407",
         "kinosat"
       ],
-      "programmeCount": 144
+      "programmeCount": 169
     },
     {
       "name": "КиноМеню",
@@ -949,9 +951,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "11341",
+        "8:3118",
         "kinosezon"
       ],
-      "programmeCount": 50
+      "programmeCount": 75
     },
     {
       "name": "Кинохит",
@@ -959,9 +963,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "542",
         "kinoxit"
       ],
-      "programmeCount": 132
+      "programmeCount": 269
     },
     {
       "name": "Киноужас",
@@ -969,9 +974,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2493",
+        "8:3108",
         "kinouzhas"
       ],
-      "programmeCount": 131
+      "programmeCount": 246
     },
     {
       "name": "Киномикс",
@@ -979,9 +986,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "644",
         "kinomiks"
       ],
-      "programmeCount": 126
+      "programmeCount": 220
     },
     {
       "name": "Наше новое кино",
@@ -989,17 +997,21 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "485",
         "nashe-novoe-kino"
       ],
-      "programmeCount": 128
+      "programmeCount": 264
     },
     {
       "name": "Kinoteatr",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "2652",
+        "itv-11"
+      ],
+      "programmeCount": 5
     },
     {
       "name": "Кино ТВ",
@@ -1007,11 +1019,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1037",
+        "8:1653",
+        "8:2180",
         "kino-tv",
-        "kino-tv-pl4",
-        "kino-tv-pl7"
+        "kino-tv-pl4"
       ],
-      "programmeCount": 217
+      "programmeCount": 365
     },
     {
       "name": "Всё ТВ HD",
@@ -1029,7 +1043,7 @@
       "xmltvIds": [
         "sovkino"
       ],
-      "programmeCount": 38
+      "programmeCount": 84
     },
     {
       "name": "Bollywood",
@@ -1037,9 +1051,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1395",
         "bollywood-hd"
       ],
-      "programmeCount": 36
+      "programmeCount": 139
     },
     {
       "name": "Арт",
@@ -1047,9 +1062,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:300177",
+        "9080",
         "art-tv"
       ],
-      "programmeCount": 77
+      "programmeCount": 124
     },
     {
       "name": "Классика Кино",
@@ -1059,7 +1076,7 @@
       "xmltvIds": [
         "klassika-kino"
       ],
-      "programmeCount": 30
+      "programmeCount": 63
     },
     {
       "name": "НТВ Хит",
@@ -1077,9 +1094,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1754",
         "ntv-serial"
       ],
-      "programmeCount": 94
+      "programmeCount": 166
     },
     {
       "name": "Star Cinema",
@@ -1087,10 +1105,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:2398",
         "star-cinema",
         "star-cinema-ua"
       ],
-      "programmeCount": 130
+      "programmeCount": 216
     },
     {
       "name": "Пёс",
@@ -1100,7 +1119,7 @@
       "xmltvIds": [
         "pes-ua"
       ],
-      "programmeCount": 50
+      "programmeCount": 74
     },
     {
       "name": "Скорая помощь",
@@ -1126,7 +1145,7 @@
       "xmltvIds": [
         "che"
       ],
-      "programmeCount": 160
+      "programmeCount": 452
     },
     {
       "name": "Че +2",
@@ -1136,7 +1155,7 @@
       "xmltvIds": [
         "che-pl2"
       ],
-      "programmeCount": 159
+      "programmeCount": 449
     },
     {
       "name": "Че +4",
@@ -1146,7 +1165,7 @@
       "xmltvIds": [
         "che-pl4"
       ],
-      "programmeCount": 157
+      "programmeCount": 261
     },
     {
       "name": "Че +7",
@@ -1156,7 +1175,7 @@
       "xmltvIds": [
         "che-pl7"
       ],
-      "programmeCount": 153
+      "programmeCount": 481
     },
     {
       "name": "Суббота",
@@ -1166,7 +1185,7 @@
       "xmltvIds": [
         "super"
       ],
-      "programmeCount": 171
+      "programmeCount": 244
     },
     {
       "name": "Суббота +2",
@@ -1176,7 +1195,7 @@
       "xmltvIds": [
         "super-pl2"
       ],
-      "programmeCount": 140
+      "programmeCount": 208
     },
     {
       "name": "Суббота +4",
@@ -1186,7 +1205,7 @@
       "xmltvIds": [
         "super-pl4"
       ],
-      "programmeCount": 146
+      "programmeCount": 218
     },
     {
       "name": "Суббота +7",
@@ -1196,7 +1215,7 @@
       "xmltvIds": [
         "super-pl7"
       ],
-      "programmeCount": 165
+      "programmeCount": 230
     },
     {
       "name": "ТНТ4",
@@ -1206,7 +1225,7 @@
       "xmltvIds": [
         "tnt4"
       ],
-      "programmeCount": 128
+      "programmeCount": 317
     },
     {
       "name": "ТНТ4 +2",
@@ -1216,7 +1235,7 @@
       "xmltvIds": [
         "tnt4-pl2"
       ],
-      "programmeCount": 131
+      "programmeCount": 313
     },
     {
       "name": "ТНТ4 +4",
@@ -1226,7 +1245,7 @@
       "xmltvIds": [
         "tnt4-pl4"
       ],
-      "programmeCount": 131
+      "programmeCount": 275
     },
     {
       "name": "ТНТ4 +7",
@@ -1236,7 +1255,7 @@
       "xmltvIds": [
         "tnt4-pl7"
       ],
-      "programmeCount": 132
+      "programmeCount": 304
     },
     {
       "name": "СТС Love",
@@ -1246,7 +1265,7 @@
       "xmltvIds": [
         "sts-love"
       ],
-      "programmeCount": 112
+      "programmeCount": 226
     },
     {
       "name": "СТС Love +2",
@@ -1256,7 +1275,7 @@
       "xmltvIds": [
         "sts-love-pl2"
       ],
-      "programmeCount": 115
+      "programmeCount": 276
     },
     {
       "name": "СТС Love +4",
@@ -1266,7 +1285,7 @@
       "xmltvIds": [
         "sts-love-pl4"
       ],
-      "programmeCount": 118
+      "programmeCount": 328
     },
     {
       "name": "Ю",
@@ -1276,7 +1295,7 @@
       "xmltvIds": [
         "yu"
       ],
-      "programmeCount": 36
+      "programmeCount": 54
     },
     {
       "name": "Ю +2",
@@ -1286,7 +1305,7 @@
       "xmltvIds": [
         "yu-pl2"
       ],
-      "programmeCount": 35
+      "programmeCount": 52
     },
     {
       "name": "Ю +4",
@@ -1296,7 +1315,7 @@
       "xmltvIds": [
         "yu-pl4"
       ],
-      "programmeCount": 33
+      "programmeCount": 50
     },
     {
       "name": "Ю +7",
@@ -1306,7 +1325,7 @@
       "xmltvIds": [
         "yu-pl7"
       ],
-      "programmeCount": 33
+      "programmeCount": 49
     },
     {
       "name": "Продвижение",
@@ -1314,12 +1333,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2297",
         "prodvizhenie",
         "prodvizhenie-pl3",
         "prodvizhenie-pl4",
         "prodvizhenie-pl7"
       ],
-      "programmeCount": 214
+      "programmeCount": 381
     },
     {
       "name": "Твоё ТВ",
@@ -1339,7 +1359,7 @@
       "xmltvIds": [
         "tvoetv-humor"
       ],
-      "programmeCount": 93
+      "programmeCount": 294
     },
     {
       "name": "Теледом",
@@ -1347,9 +1367,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2139",
+        "2:2139",
         "teledom"
       ],
-      "programmeCount": 102
+      "programmeCount": 283
     },
     {
       "name": "Тео ТВ",
@@ -1357,9 +1379,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6783",
         "teotv"
       ],
-      "programmeCount": 69
+      "programmeCount": 148
     },
     {
       "name": "7 TV",
@@ -1367,9 +1390,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7-tv",
         "7tv"
       ],
-      "programmeCount": 51
+      "programmeCount": 127
     },
     {
       "name": "Толк",
@@ -1377,9 +1401,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2473",
         "tolk"
       ],
-      "programmeCount": 109
+      "programmeCount": 135
     },
     {
       "name": "Ты супер!",
@@ -1405,7 +1430,7 @@
       "xmltvIds": [
         "kvartal-tv"
       ],
-      "programmeCount": 73
+      "programmeCount": 110
     },
     {
       "name": "Fashion",
@@ -1413,17 +1438,20 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:1282",
         "fashion-one-4k"
       ],
-      "programmeCount": 198
+      "programmeCount": 952
     },
     {
       "name": "World Fashion",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "world-fashion"
+      ],
+      "programmeCount": 1855
     },
     {
       "name": "Luxury",
@@ -1431,10 +1459,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "luxury",
-        "luxury-hd"
+        "2759",
+        "3:2072",
+        "7104",
+        "Luxury",
+        "luxury"
       ],
-      "programmeCount": 181
+      "programmeCount": 326
     },
     {
       "name": "RTД",
@@ -1444,7 +1475,7 @@
       "xmltvIds": [
         "rtd-ru"
       ],
-      "programmeCount": 167
+      "programmeCount": 245
     },
     {
       "name": "Звезда Плюс",
@@ -1454,7 +1485,7 @@
       "xmltvIds": [
         "zvezda-plus"
       ],
-      "programmeCount": 122
+      "programmeCount": 430
     },
     {
       "name": "Следствие вели...",
@@ -1470,9 +1501,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9015",
         "neizvestnaya-rosia"
       ],
-      "programmeCount": 128
+      "programmeCount": 410
     },
     {
       "name": "Открытый мир",
@@ -1480,9 +1512,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2462",
         "otkryty-mir"
       ],
-      "programmeCount": 84
+      "programmeCount": 194
     },
     {
       "name": "Конгресс",
@@ -1500,7 +1533,7 @@
       "xmltvIds": [
         "terra-inkognita"
       ],
-      "programmeCount": 84
+      "programmeCount": 344
     },
     {
       "name": "Большая Азия",
@@ -1508,9 +1541,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2417",
         "bolshaya-azia"
       ],
-      "programmeCount": 277
+      "programmeCount": 435
     },
     {
       "name": "Неизвестная Планета",
@@ -1518,9 +1552,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:2291",
         "neizvestnaya-planeta"
       ],
-      "programmeCount": 94
+      "programmeCount": 136
     },
     {
       "name": "Полет",
@@ -1538,7 +1573,7 @@
       "xmltvIds": [
         "no_epg"
       ],
-      "programmeCount": 41
+      "programmeCount": 104
     },
     {
       "name": "Охота и рыбалка",
@@ -1546,9 +1581,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2419",
         "oxota-i-rybalka"
       ],
-      "programmeCount": 182
+      "programmeCount": 618
     },
     {
       "name": "Авто 24",
@@ -1556,9 +1592,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2008",
         "avto24"
       ],
-      "programmeCount": 356
+      "programmeCount": 862
     },
     {
       "name": "НТВ Стиль жизни",
@@ -1566,9 +1603,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1755",
         "ntv-style"
       ],
-      "programmeCount": 108
+      "programmeCount": 194
     },
     {
       "name": "Аква",
@@ -1586,7 +1624,7 @@
       "xmltvIds": [
         "prnk-tv"
       ],
-      "programmeCount": 91
+      "programmeCount": 236
     },
     {
       "name": "BRICS",
@@ -1602,9 +1640,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2298",
+        "3:852",
         "zagorodnaya-zhizn"
       ],
-      "programmeCount": 303
+      "programmeCount": 838
     },
     {
       "name": "Univer Универ",
@@ -1620,9 +1660,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:1433",
         "prosveschenie"
       ],
-      "programmeCount": 102
+      "programmeCount": 349
     },
     {
       "name": "Nano Нано",
@@ -1646,9 +1687,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "foodman-club"
+        "foodman-club",
+        "joy-cook"
       ],
-      "programmeCount": 14
+      "programmeCount": 81
     },
     {
       "name": "Тонус",
@@ -1658,7 +1700,7 @@
       "xmltvIds": [
         "tonus-tv"
       ],
-      "programmeCount": 104
+      "programmeCount": 221
     },
     {
       "name": "М24 Москва",
@@ -1668,7 +1710,7 @@
       "xmltvIds": [
         "moskva-24"
       ],
-      "programmeCount": 205
+      "programmeCount": 664
     },
     {
       "name": "Мир 24",
@@ -1678,7 +1720,7 @@
       "xmltvIds": [
         "mir-24"
       ],
-      "programmeCount": 511
+      "programmeCount": 742
     },
     {
       "name": "РБК",
@@ -1686,9 +1728,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "743",
         "rbk"
       ],
-      "programmeCount": 201
+      "programmeCount": 665
     },
     {
       "name": "ОСН",
@@ -1712,9 +1755,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2269",
         "rt-news"
       ],
-      "programmeCount": 105
+      "programmeCount": 276
     },
     {
       "name": "360",
@@ -1722,9 +1766,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "360-podmoskovie"
+        "2265",
+        "360-podmoskovie",
+        "8:1832"
       ],
-      "programmeCount": 175
+      "programmeCount": 605
     },
     {
       "name": "360 Новости",
@@ -1732,9 +1778,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "360-news"
+        "360-news",
+        "4458"
       ],
-      "programmeCount": 146
+      "programmeCount": 386
     },
     {
       "name": "Известия",
@@ -1742,9 +1789,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2271",
         "izvestia"
       ],
-      "programmeCount": 749
+      "programmeCount": 1232
     },
     {
       "name": "РЖД",
@@ -1754,7 +1802,7 @@
       "xmltvIds": [
         "rzhd-tv"
       ],
-      "programmeCount": 66
+      "programmeCount": 280
     },
     {
       "name": "Вместе РФ",
@@ -1762,9 +1810,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2398",
         "vmeste-rf"
       ],
-      "programmeCount": 176
+      "programmeCount": 846
     },
     {
       "name": "CGTN Русский",
@@ -1772,10 +1821,12 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2268",
         "cctv-ru",
-        "cgtn"
+        "cgtn",
+        "ch3318"
       ],
-      "programmeCount": 262
+      "programmeCount": 403
     },
     {
       "name": "DW",
@@ -1791,16 +1842,19 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7258",
         "ntv-mir"
       ],
-      "programmeCount": 70
+      "programmeCount": 177
     },
     {
       "name": "Россия РТР",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "2547"
+      ],
       "programmeCount": 0
     },
     {
@@ -1809,9 +1863,12 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "Euronews.HD.mt",
+        "Euronews.pl",
+        "GB2600019ON",
         "euronews"
       ],
-      "programmeCount": 338
+      "programmeCount": 1082
     },
     {
       "name": "Союзный",
@@ -1819,9 +1876,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "sojuzny"
+        "2294",
+        "sojuzny",
+        "tro"
       ],
-      "programmeCount": 97
+      "programmeCount": 129
     },
     {
       "name": "Красная линия",
@@ -1829,9 +1888,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2476",
+        "3:2147",
         "krasnaya-linia"
       ],
-      "programmeCount": 81
+      "programmeCount": 148
     },
     {
       "name": "НТВ Право",
@@ -1839,9 +1900,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1753",
         "ntv-pravo"
       ],
-      "programmeCount": 94
+      "programmeCount": 169
     },
     {
       "name": "Про бизнес",
@@ -1849,9 +1911,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2753",
+        "2:2753",
         "pro-business"
       ],
-      "programmeCount": 97
+      "programmeCount": 208
     },
     {
       "name": "Магнат",
@@ -1871,7 +1935,7 @@
       "xmltvIds": [
         "2na2"
       ],
-      "programmeCount": 66
+      "programmeCount": 191
     },
     {
       "name": "2x2 +2",
@@ -1881,7 +1945,7 @@
       "xmltvIds": [
         "2na2-pl2"
       ],
-      "programmeCount": 41
+      "programmeCount": 573
     },
     {
       "name": "2x2 +4",
@@ -1891,7 +1955,7 @@
       "xmltvIds": [
         "2na2-pl4"
       ],
-      "programmeCount": 66
+      "programmeCount": 184
     },
     {
       "name": "2x2 +7",
@@ -1901,7 +1965,7 @@
       "xmltvIds": [
         "2na2-pl7"
       ],
-      "programmeCount": 63
+      "programmeCount": 548
     },
     {
       "name": "Солнце",
@@ -1911,7 +1975,7 @@
       "xmltvIds": [
         "solnce"
       ],
-      "programmeCount": 44
+      "programmeCount": 63
     },
     {
       "name": "Солнце +2",
@@ -1921,7 +1985,7 @@
       "xmltvIds": [
         "solnce-pl2"
       ],
-      "programmeCount": 30
+      "programmeCount": 62
     },
     {
       "name": "Солнце +4",
@@ -1931,7 +1995,7 @@
       "xmltvIds": [
         "solnce-pl4"
       ],
-      "programmeCount": 30
+      "programmeCount": 61
     },
     {
       "name": "Солнце +7",
@@ -1941,7 +2005,7 @@
       "xmltvIds": [
         "solnce-pl7"
       ],
-      "programmeCount": 29
+      "programmeCount": 62
     },
     {
       "name": "Маша и Медведь",
@@ -1965,9 +2029,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "ducktv"
+        "2156",
+        "CA3400004MA",
+        "DEBC4700007JV",
+        "ESBC4700001GR",
+        "ITBC4700001E6"
       ],
-      "programmeCount": 2948
+      "programmeCount": 7899
     },
     {
       "name": "Смайл",
@@ -1999,9 +2067,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "multimania"
+        "multimania",
+        "multimania-lv"
       ],
-      "programmeCount": 48
+      "programmeCount": 521
     },
     {
       "name": "NikNik",
@@ -2025,9 +2094,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9327",
         "tooku"
       ],
-      "programmeCount": 80
+      "programmeCount": 111
     },
     {
       "name": "Плюс минус 16",
@@ -2035,9 +2105,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "11371",
         "ruskorabl"
       ],
-      "programmeCount": 151
+      "programmeCount": 284
     },
     {
       "name": "Матч! Футбол 3",
@@ -2045,9 +2116,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2005",
+        "8:300129",
         "match-football3"
       ],
-      "programmeCount": 131
+      "programmeCount": 177
     },
     {
       "name": "Волейбол",
@@ -2055,9 +2128,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "11428",
+        "8:300184",
         "voleybol"
       ],
-      "programmeCount": 75
+      "programmeCount": 96
     },
     {
       "name": "Eurosport 1",
@@ -2065,9 +2140,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "eurosport1"
+        "2052",
+        "Eurosport.1.(hr).cz",
+        "Eurosport.1.HD.pl",
+        "Eurosport.1.HD.pt",
+        "Eurosport.1.de"
       ],
-      "programmeCount": 221
+      "programmeCount": 562
     },
     {
       "name": "Старт",
@@ -2075,9 +2154,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2530",
+        "3:2154",
         "start"
       ],
-      "programmeCount": 54
+      "programmeCount": 86
     },
     {
       "name": "Старт Баскет",
@@ -2087,7 +2168,7 @@
       "xmltvIds": [
         "start-basket"
       ],
-      "programmeCount": 47
+      "programmeCount": 69
     },
     {
       "name": "Старт Триумф",
@@ -2095,9 +2176,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9112",
         "start-triumf"
       ],
-      "programmeCount": 34
+      "programmeCount": 87
     },
     {
       "name": "MMA",
@@ -2299,7 +2381,7 @@
       "xmltvIds": [
         "smotrim-100-lubov"
       ],
-      "programmeCount": 31
+      "programmeCount": 71
     },
     {
       "name": "100% Мужское",
@@ -2309,7 +2391,7 @@
       "xmltvIds": [
         "smotrim-100-muzhskoe"
       ],
-      "programmeCount": 51
+      "programmeCount": 113
     },
     {
       "name": "100% Классика",
@@ -2319,7 +2401,7 @@
       "xmltvIds": [
         "smotrim-100-klassika"
       ],
-      "programmeCount": 23
+      "programmeCount": 52
     },
     {
       "name": "100% Праздник",
@@ -2329,7 +2411,7 @@
       "xmltvIds": [
         "smotrim-100-prazdnik"
       ],
-      "programmeCount": 30
+      "programmeCount": 62
     },
     {
       "name": "100% Детское",
@@ -2339,7 +2421,7 @@
       "xmltvIds": [
         "smotrim-100-detskoe"
       ],
-      "programmeCount": 45
+      "programmeCount": 92
     },
     {
       "name": "100% Факты",
@@ -2349,7 +2431,7 @@
       "xmltvIds": [
         "smotrim-100-fakty"
       ],
-      "programmeCount": 40
+      "programmeCount": 88
     },
     {
       "name": "100% Горького",
@@ -2359,7 +2441,7 @@
       "xmltvIds": [
         "smotrim-100-gorkogo"
       ],
-      "programmeCount": 36
+      "programmeCount": 52
     },
     {
       "name": "100% К одному",
@@ -2377,7 +2459,7 @@
       "xmltvIds": [
         "smotrim-100-talkshow"
       ],
-      "programmeCount": 52
+      "programmeCount": 76
     },
     {
       "name": "Disney",
@@ -2385,9 +2467,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "disney",
         "disney-c"
       ],
-      "programmeCount": 161
+      "programmeCount": 308
     },
     {
       "name": "JTX",
@@ -2786,10 +2869,12 @@
     {
       "name": "MAX",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "Max.HD.al"
+      ],
+      "programmeCount": 30
     },
     {
       "name": "FRXNKL1N",
@@ -2981,9 +3066,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6258",
         "kino1int-tviksel"
       ],
-      "programmeCount": 41
+      "programmeCount": 70
     },
     {
       "name": "Детское кино",
@@ -2991,9 +3077,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6260",
         "detskoe-kino"
       ],
-      "programmeCount": 537
+      "programmeCount": 915
     },
     {
       "name": "КиноАзия",
@@ -3067,9 +3154,12 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2:821",
+        "821",
+        "8:291",
         "kinokomedia"
       ],
-      "programmeCount": 123
+      "programmeCount": 158
     },
     {
       "name": "КиноФантастика",
@@ -3213,9 +3303,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1036",
         "istoria"
       ],
-      "programmeCount": 117
+      "programmeCount": 202
     },
     {
       "name": "Фильмы-катастрофы",
@@ -3335,9 +3426,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2311",
         "prikluchenia-hd"
       ],
-      "programmeCount": 133
+      "programmeCount": 228
     },
     {
       "name": "Ретро-фантастика",
@@ -3353,9 +3445,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2402",
         "retro-tv"
       ],
-      "programmeCount": 71
+      "programmeCount": 106
     },
     {
       "name": "Романтические комедии",
@@ -3523,9 +3616,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2239",
+        "8:100091",
         "malysh"
       ],
-      "programmeCount": 492
+      "programmeCount": 1362
     },
     {
       "name": "Тюрьма и побег",
@@ -3538,9 +3633,11 @@
     {
       "name": "Ужасы",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "17032"
+      ],
       "programmeCount": 0
     },
     {
@@ -3578,9 +3675,11 @@
     {
       "name": "Боевики",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "17030"
+      ],
       "programmeCount": 0
     },
     {
@@ -3666,218 +3765,272 @@
     {
       "name": "КАДР Боевик",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-boevik"
+      ],
+      "programmeCount": 61
     },
     {
       "name": "КАДР Детектив",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-detektiv"
+      ],
+      "programmeCount": 64
     },
     {
       "name": "КАДР Хиты",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-hity"
+      ],
+      "programmeCount": 58
     },
     {
       "name": "КАДР Малыши",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-malyshi"
+      ],
+      "programmeCount": 88
     },
     {
       "name": "КАДР Мир",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-mir"
+      ],
+      "programmeCount": 79
     },
     {
       "name": "КАДР Мульт",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-mult"
+      ],
+      "programmeCount": 85
     },
     {
       "name": "КАДР Наука",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-nauka"
+      ],
+      "programmeCount": 79
     },
     {
       "name": "КАДР Новинки",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-novinki"
+      ],
+      "programmeCount": 73
     },
     {
       "name": "КАДР Родное",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-rodnoe"
+      ],
+      "programmeCount": 67
     },
     {
       "name": "КАДР Советское",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-sovetskoe"
+      ],
+      "programmeCount": 73
     },
     {
       "name": "КАДР Триллер",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-triller"
+      ],
+      "programmeCount": 67
     },
     {
       "name": "КАДР Ужасы",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-uzhasy"
+      ],
+      "programmeCount": 67
     },
     {
       "name": "КАДР Военное",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-voennoe"
+      ],
+      "programmeCount": 61
     },
     {
       "name": "КАДР Кино",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-kino"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР Комедия",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-komediya"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР Мелодрама",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-melodrama"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР Фантастика",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-fantastika"
+      ],
+      "programmeCount": 61
     },
     {
       "name": "КАДР Приключения",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-priklyucheniya"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР Артхаус",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-arthaus"
+      ],
+      "programmeCount": 55
     },
     {
       "name": "КАДР Культ",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-kult"
+      ],
+      "programmeCount": 64
     },
     {
       "name": "КАДР Аниме",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-anime"
+      ],
+      "programmeCount": 73
     },
     {
       "name": "КАДР Болливуд",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-bollivud"
+      ],
+      "programmeCount": 55
     },
     {
       "name": "КАДР Турция",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-turciya"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР Семья",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-semya"
+      ],
+      "programmeCount": 73
     },
     {
       "name": "КАДР Док",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-dok"
+      ],
+      "programmeCount": 70
     },
     {
       "name": "КАДР История",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-istoriya"
+      ],
+      "programmeCount": 67
     },
     {
       "name": "КАДР Природа",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "kadr-priroda"
+      ],
+      "programmeCount": 85
     },
     {
       "name": "RuTube",
@@ -3895,7 +4048,7 @@
       "xmltvIds": [
         "pervy"
       ],
-      "programmeCount": 94
+      "programmeCount": 144
     },
     {
       "name": "Матч!",
@@ -3905,7 +4058,7 @@
       "xmltvIds": [
         "match-tv"
       ],
-      "programmeCount": 203
+      "programmeCount": 321
     },
     {
       "name": "НТВ",
@@ -3915,7 +4068,7 @@
       "xmltvIds": [
         "ntv"
       ],
-      "programmeCount": 92
+      "programmeCount": 163
     },
     {
       "name": "Россия К",
@@ -3925,7 +4078,7 @@
       "xmltvIds": [
         "kultura"
       ],
-      "programmeCount": 125
+      "programmeCount": 334
     },
     {
       "name": "ОТР",
@@ -3935,7 +4088,7 @@
       "xmltvIds": [
         "otr"
       ],
-      "programmeCount": 87
+      "programmeCount": 240
     },
     {
       "name": "Спас",
@@ -3945,7 +4098,7 @@
       "xmltvIds": [
         "spas"
       ],
-      "programmeCount": 152
+      "programmeCount": 369
     },
     {
       "name": "ТВ3",
@@ -3955,7 +4108,7 @@
       "xmltvIds": [
         "tv3-ru"
       ],
-      "programmeCount": 348
+      "programmeCount": 405
     },
     {
       "name": "Пятница",
@@ -3965,7 +4118,7 @@
       "xmltvIds": [
         "piatnica"
       ],
-      "programmeCount": 126
+      "programmeCount": 163
     },
     {
       "name": "Звезда",
@@ -3975,7 +4128,7 @@
       "xmltvIds": [
         "zvezda"
       ],
-      "programmeCount": 78
+      "programmeCount": 240
     },
     {
       "name": "Мир",
@@ -3985,7 +4138,7 @@
       "xmltvIds": [
         "mir"
       ],
-      "programmeCount": 126
+      "programmeCount": 314
     },
     {
       "name": "Мир 24",
@@ -3995,7 +4148,7 @@
       "xmltvIds": [
         "mir-24"
       ],
-      "programmeCount": 511
+      "programmeCount": 742
     },
     {
       "name": "ТНТ",
@@ -4005,7 +4158,7 @@
       "xmltvIds": [
         "tnt"
       ],
-      "programmeCount": 106
+      "programmeCount": 244
     },
     {
       "name": "ТНТ4",
@@ -4015,7 +4168,7 @@
       "xmltvIds": [
         "tnt4"
       ],
-      "programmeCount": 128
+      "programmeCount": 317
     },
     {
       "name": "М24 Москва",
@@ -4025,7 +4178,7 @@
       "xmltvIds": [
         "moskva-24"
       ],
-      "programmeCount": 205
+      "programmeCount": 664
     },
     {
       "name": "СТС Love",
@@ -4035,7 +4188,7 @@
       "xmltvIds": [
         "sts-love"
       ],
-      "programmeCount": 112
+      "programmeCount": 226
     },
     {
       "name": "2x2",
@@ -4045,7 +4198,7 @@
       "xmltvIds": [
         "2na2"
       ],
-      "programmeCount": 66
+      "programmeCount": 191
     },
     {
       "name": "Суббота",
@@ -4055,7 +4208,7 @@
       "xmltvIds": [
         "super"
       ],
-      "programmeCount": 171
+      "programmeCount": 244
     },
     {
       "name": "Ю",
@@ -4065,7 +4218,7 @@
       "xmltvIds": [
         "yu"
       ],
-      "programmeCount": 36
+      "programmeCount": 54
     },
     {
       "name": "Наше Аниме",
@@ -4105,9 +4258,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "cartoon-network"
+        "601",
+        "Cartoon.Network.(BIH).ba",
+        "Cartoon.Network.(en2).cz",
+        "Cartoon.Network.HD.pl",
+        "Cartoon.Network.HD.pt"
       ],
-      "programmeCount": 47
+      "programmeCount": 2010
     },
     {
       "name": "Мультимейшин",
@@ -4139,12 +4296,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7669",
         "solnce",
         "solnce-pl2",
         "solnce-pl4",
         "solnce-pl7"
       ],
-      "programmeCount": 133
+      "programmeCount": 262
     },
     {
       "name": "Ключайка",
@@ -4163,7 +4321,7 @@
         "kinozelezo",
         "okko-tv"
       ],
-      "programmeCount": 151
+      "programmeCount": 158
     },
     {
       "name": "Кинолаффка",
@@ -4174,7 +4332,7 @@
         "kinolaffka",
         "okko-geroi"
       ],
-      "programmeCount": 12
+      "programmeCount": 24
     },
     {
       "name": "Кино и Жизнь",
@@ -4184,7 +4342,7 @@
       "xmltvIds": [
         "kino-i-zhizn"
       ],
-      "programmeCount": 47
+      "programmeCount": 99
     },
     {
       "name": "Твой кинотеатр",
@@ -4200,9 +4358,12 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1031",
+        "FOX.HD.pl",
+        "FOX.es",
         "fox"
       ],
-      "programmeCount": 161
+      "programmeCount": 509
     },
     {
       "name": "Fox Life",
@@ -4210,9 +4371,12 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "615",
+        "FOX.LIFE.HD.mt",
+        "fox-life",
         "foxlife"
       ],
-      "programmeCount": 152
+      "programmeCount": 509
     },
     {
       "name": "Мелодрамы",
@@ -4257,9 +4421,11 @@
     {
       "name": "Ужасы",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "17032"
+      ],
       "programmeCount": 0
     },
     {
@@ -4332,9 +4498,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2417",
         "bolshaya-azia"
       ],
-      "programmeCount": 277
+      "programmeCount": 435
     },
     {
       "name": "Индийские",
@@ -4376,7 +4543,7 @@
       "xmltvIds": [
         "epic-media-love"
       ],
-      "programmeCount": 11
+      "programmeCount": 14
     },
     {
       "name": "Epic Media Plus",
@@ -4386,7 +4553,7 @@
       "xmltvIds": [
         "epic-media-plus"
       ],
-      "programmeCount": 9
+      "programmeCount": 12
     },
     {
       "name": "Amazon Prime Mans Club",
@@ -4450,9 +4617,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2287",
         "radost-moya"
       ],
-      "programmeCount": 183
+      "programmeCount": 506
     },
     {
       "name": "Вместе РФ",
@@ -4460,9 +4628,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2398",
         "vmeste-rf"
       ],
-      "programmeCount": 176
+      "programmeCount": 846
     },
     {
       "name": "Тайна",
@@ -4470,9 +4639,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2426",
         "tayna"
       ],
-      "programmeCount": 87
+      "programmeCount": 134
     },
     {
       "name": "TLC",
@@ -4480,9 +4650,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "tlc"
+        "425",
+        "TLC+1.uk",
+        "TLC.(hr).cz",
+        "TLC.HD.uk",
+        "TLC.fr"
       ],
-      "programmeCount": 183
+      "programmeCount": 715
     },
     {
       "name": "360",
@@ -4490,9 +4664,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "360-podmoskovie"
+        "2265",
+        "360-podmoskovie",
+        "8:1832"
       ],
-      "programmeCount": 175
+      "programmeCount": 605
     },
     {
       "name": "Продвижение",
@@ -4500,12 +4676,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2297",
         "prodvizhenie",
         "prodvizhenie-pl3",
         "prodvizhenie-pl4",
         "prodvizhenie-pl7"
       ],
-      "programmeCount": 214
+      "programmeCount": 381
     },
     {
       "name": "Толк",
@@ -4513,9 +4690,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2473",
         "tolk"
       ],
-      "programmeCount": 109
+      "programmeCount": 135
     },
     {
       "name": "Discovery",
@@ -4525,7 +4703,7 @@
       "xmltvIds": [
         "discovery-channel"
       ],
-      "programmeCount": 267
+      "programmeCount": 314
     },
     {
       "name": "Investigation Discovery",
@@ -4533,9 +4711,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "id-xtra-eu"
+        "2507",
+        "ID.nl",
+        "Investigation.Discovery.HD.(Pacific).us2",
+        "Investigation.Discovery.HD.us2",
+        "Investigation.Discovery.bg"
       ],
-      "programmeCount": 84
+      "programmeCount": 456
     },
     {
       "name": "National Geographic",
@@ -4543,9 +4725,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "national-geographic"
+        "102",
+        "National.Geographic.(hr).cz",
+        "National.Geographic.Channel.bg",
+        "National.Geographic.HD.(Pacific).us2",
+        "National.Geographic.HD.hu"
       ],
-      "programmeCount": 329
+      "programmeCount": 898
     },
     {
       "name": "Travel Channel",
@@ -4553,9 +4739,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "613",
+        "Travel.Channel.HD.pt",
+        "Travel.Channel.cz",
+        "Travel.Channel.pl",
         "travel-channel"
       ],
-      "programmeCount": 110
+      "programmeCount": 449
     },
     {
       "name": "Охотник и рыболов",
@@ -4563,10 +4753,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1681",
         "oxotnik-i-rybolov",
         "oxotnik-i-rybolov-hd"
       ],
-      "programmeCount": 600
+      "programmeCount": 1378
     },
     {
       "name": "Animal Planet",
@@ -4574,9 +4765,13 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "animal-planet-eu"
+        "365",
+        "Animal.Planet.(niem.).pl",
+        "Animal.Planet.HD.(BIH).ba",
+        "Animal.Planet.HD.mt",
+        "Animal.Planet.HD.us2"
       ],
-      "programmeCount": 268
+      "programmeCount": 1018
     },
     {
       "name": "Загородный",
@@ -4584,17 +4779,20 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2463",
         "zagorodny"
       ],
-      "programmeCount": 109
+      "programmeCount": 268
     },
     {
       "name": "World Fashion",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "world-fashion"
+      ],
+      "programmeCount": 1855
     },
     {
       "name": "Волейбол",
@@ -4602,9 +4800,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "11428",
+        "8:300184",
         "voleybol"
       ],
-      "programmeCount": 75
+      "programmeCount": 96
     },
     {
       "name": "Смайл",
@@ -4620,9 +4820,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "sojuzny"
+        "2294",
+        "sojuzny",
+        "tro"
       ],
-      "programmeCount": 97
+      "programmeCount": 129
     },
     {
       "name": "Арис 24",
@@ -4630,9 +4832,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7708",
         "aris24"
       ],
-      "programmeCount": 55
+      "programmeCount": 137
     },
     {
       "name": "Вся Уфа",
@@ -4640,9 +4843,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5722",
         "vsia-ufa"
       ],
-      "programmeCount": 108
+      "programmeCount": 137
     },
     {
       "name": "Среда",
@@ -4650,9 +4854,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9083",
         "sreda"
       ],
-      "programmeCount": 54
+      "programmeCount": 82
     },
     {
       "name": "Липецк 24",
@@ -4662,7 +4867,7 @@
       "xmltvIds": [
         "lipeck24"
       ],
-      "programmeCount": 25
+      "programmeCount": 35
     },
     {
       "name": "Первоуральск",
@@ -4678,9 +4883,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5777",
         "abakan24"
       ],
-      "programmeCount": 73
+      "programmeCount": 150
     },
     {
       "name": "Омск ТВ",
@@ -4690,7 +4896,7 @@
       "xmltvIds": [
         "omsk-tv"
       ],
-      "programmeCount": 151
+      "programmeCount": 306
     },
     {
       "name": "Рифей",
@@ -4708,7 +4914,7 @@
       "xmltvIds": [
         "bars"
       ],
-      "programmeCount": 105
+      "programmeCount": 222
     },
     {
       "name": "Липецкое время",
@@ -4716,9 +4922,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5810",
         "lipeckoe-vremia"
       ],
-      "programmeCount": 40
+      "programmeCount": 69
     },
     {
       "name": "ННТВ",
@@ -4728,7 +4935,7 @@
       "xmltvIds": [
         "nntv"
       ],
-      "programmeCount": 63
+      "programmeCount": 135
     },
     {
       "name": "HHQ",
@@ -4749,9 +4956,11 @@
     {
       "name": "Сургут 1",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "6792"
+      ],
       "programmeCount": 0
     },
     {
@@ -4760,9 +4969,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6791",
         "86-surgut"
       ],
-      "programmeCount": 98
+      "programmeCount": 148
     },
     {
       "name": "ЮУРГУ",
@@ -4772,7 +4982,7 @@
       "xmltvIds": [
         "insit-tv"
       ],
-      "programmeCount": 96
+      "programmeCount": 138
     },
     {
       "name": "Югра",
@@ -4780,9 +4990,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "4640",
         "yugra"
       ],
-      "programmeCount": 70
+      "programmeCount": 151
     },
     {
       "name": "Крым 24",
@@ -4790,9 +5001,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2474",
         "krym24"
       ],
-      "programmeCount": 274
+      "programmeCount": 483
     },
     {
       "name": "Лен ТВ",
@@ -4816,9 +5028,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7710",
         "rgvk-dagestan"
       ],
-      "programmeCount": 82
+      "programmeCount": 402
     },
     {
       "name": "41 Регион",
@@ -4828,7 +5041,7 @@
       "xmltvIds": [
         "41region"
       ],
-      "programmeCount": 359
+      "programmeCount": 487
     },
     {
       "name": "Мы",
@@ -4838,7 +5051,7 @@
       "xmltvIds": [
         "myy"
       ],
-      "programmeCount": 202
+      "programmeCount": 259
     },
     {
       "name": "Ника",
@@ -4854,9 +5067,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "UTV.uk",
         "utv"
       ],
-      "programmeCount": 111
+      "programmeCount": 191
     },
     {
       "name": "Сангат",
@@ -4872,9 +5086,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2468",
         "volga"
       ],
-      "programmeCount": 53
+      "programmeCount": 103
     },
     {
       "name": "Волга 24",
@@ -4882,9 +5097,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6756",
         "vremia-n"
       ],
-      "programmeCount": 227
+      "programmeCount": 425
     },
     {
       "name": "ЛТВ Люберцы",
@@ -4894,7 +5110,7 @@
       "xmltvIds": [
         "ltv-lubercy"
       ],
-      "programmeCount": 84
+      "programmeCount": 180
     },
     {
       "name": "78 Санкт-Петербург",
@@ -4904,7 +5120,7 @@
       "xmltvIds": [
         "78kanal"
       ],
-      "programmeCount": 82
+      "programmeCount": 183
     },
     {
       "name": "Башкортостан 24",
@@ -4912,9 +5128,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2291",
         "bashkortostan24"
       ],
-      "programmeCount": 122
+      "programmeCount": 180
     },
     {
       "name": "Саратов 24",
@@ -4922,9 +5139,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7693",
         "saratov-24"
       ],
-      "programmeCount": 81
+      "programmeCount": 344
     },
     {
       "name": "Аригус",
@@ -4942,7 +5160,7 @@
       "xmltvIds": [
         "don-24"
       ],
-      "programmeCount": 92
+      "programmeCount": 298
     },
     {
       "name": "Ветта 24",
@@ -4952,7 +5170,7 @@
       "xmltvIds": [
         "vetta24"
       ],
-      "programmeCount": 71
+      "programmeCount": 119
     },
     {
       "name": "Губерния 33",
@@ -4962,7 +5180,7 @@
       "xmltvIds": [
         "gubernia-33"
       ],
-      "programmeCount": 87
+      "programmeCount": 163
     },
     {
       "name": "ТМК",
@@ -4996,7 +5214,7 @@
       "xmltvIds": [
         "samotlor-nv"
       ],
-      "programmeCount": 75
+      "programmeCount": 100
     },
     {
       "name": "НТС Иркутск",
@@ -5006,7 +5224,7 @@
       "xmltvIds": [
         "nts-irkutsk"
       ],
-      "programmeCount": 72
+      "programmeCount": 94
     },
     {
       "name": "Евразия",
@@ -5016,7 +5234,7 @@
       "xmltvIds": [
         "evrasia"
       ],
-      "programmeCount": 121
+      "programmeCount": 170
     },
     {
       "name": "МТВ Волгоград",
@@ -5031,9 +5249,11 @@
     {
       "name": "Енисей Красноярск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "5819"
+      ],
       "programmeCount": 0
     },
     {
@@ -5047,25 +5267,31 @@
     {
       "name": "Юрган Коми",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "yurgan"
+      ],
+      "programmeCount": 193
     },
     {
       "name": "Царьград",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "Царьград.ru"
+      ],
       "programmeCount": 0
     },
     {
       "name": "ТБВ",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "11790"
+      ],
       "programmeCount": 0
     },
     {
@@ -5074,9 +5300,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5830",
         "mir-belogoria"
       ],
-      "programmeCount": 136
+      "programmeCount": 189
     },
     {
       "name": "Ямал",
@@ -5102,7 +5329,7 @@
       "xmltvIds": [
         "ntrk-ingushetia"
       ],
-      "programmeCount": 102
+      "programmeCount": 139
     },
     {
       "name": "Первый Ярославский",
@@ -5112,7 +5339,7 @@
       "xmltvIds": [
         "pervy-yaroslavsky"
       ],
-      "programmeCount": 77
+      "programmeCount": 168
     },
     {
       "name": "Истоки",
@@ -5122,7 +5349,7 @@
       "xmltvIds": [
         "rentv-istoki"
       ],
-      "programmeCount": 91
+      "programmeCount": 196
     },
     {
       "name": "Прима",
@@ -5132,7 +5359,7 @@
       "xmltvIds": [
         "prima"
       ],
-      "programmeCount": 66
+      "programmeCount": 137
     },
     {
       "name": "АСТВ",
@@ -5142,7 +5369,7 @@
       "xmltvIds": [
         "astvus"
       ],
-      "programmeCount": 309
+      "programmeCount": 437
     },
     {
       "name": "10 Новокузнецк",
@@ -5166,9 +5393,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2448",
         "soyuz"
       ],
-      "programmeCount": 883
+      "programmeCount": 1724
     },
     {
       "name": "МузСоюз",
@@ -5176,9 +5404,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2413",
+        "8:2415",
         "muzsoyuz"
       ],
-      "programmeCount": 141
+      "programmeCount": 203
     },
     {
       "name": "Три Ангела",
@@ -5186,9 +5416,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8:1801",
         "tri-angela"
       ],
-      "programmeCount": 272
+      "programmeCount": 296
     },
     {
       "name": "Радость Моя",
@@ -5196,9 +5427,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2287",
         "radost-moya"
       ],
-      "programmeCount": 183
+      "programmeCount": 506
     },
     {
       "name": "Надежда",
@@ -5206,9 +5438,11 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "1732",
+        "8:2008",
         "nadezhda"
       ],
-      "programmeCount": 209
+      "programmeCount": 564
     },
     {
       "name": "Бог Благ",
@@ -5229,10 +5463,12 @@
     {
       "name": "TBN Baltia",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "tbn-ru"
+      ],
+      "programmeCount": 211
     },
     {
       "name": "Life TV",
@@ -5253,9 +5489,11 @@
     {
       "name": "ТБН",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "8:1638"
+      ],
       "programmeCount": 0
     },
     {
@@ -5264,9 +5502,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2538",
         "belarus1"
       ],
-      "programmeCount": 84
+      "programmeCount": 118
     },
     {
       "name": "Беларусь 2",
@@ -5274,6 +5513,7 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2539",
         "belarus2"
       ],
       "programmeCount": 87
@@ -5284,17 +5524,20 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2540",
         "belarus3"
       ],
-      "programmeCount": 70
+      "programmeCount": 100
     },
     {
       "name": "Беларусь 4",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "ch3802"
+      ],
+      "programmeCount": 24
     },
     {
       "name": "Беларусь 5",
@@ -5302,6 +5545,7 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2541",
         "belarus5"
       ],
       "programmeCount": 56
@@ -5312,9 +5556,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "2170",
         "belarus24"
       ],
-      "programmeCount": 175
+      "programmeCount": 248
     },
     {
       "name": "Первый информационный | Беларусь",
@@ -5332,7 +5577,7 @@
       "xmltvIds": [
         "stv-by"
       ],
-      "programmeCount": 89
+      "programmeCount": 486
     },
     {
       "name": "Первый Крымский | Крым",
@@ -5350,7 +5595,7 @@
       "xmltvIds": [
         "millet"
       ],
-      "programmeCount": 89
+      "programmeCount": 184
     },
     {
       "name": "Крым 24 | Крым",
@@ -5376,7 +5621,7 @@
       "xmltvIds": [
         "nts-sevastopol"
       ],
-      "programmeCount": 205
+      "programmeCount": 333
     },
     {
       "name": "Белгород 24 | Белгородская область",
@@ -5442,7 +5687,7 @@
       "xmltvIds": [
         "10kanal-novokuzneck"
       ],
-      "programmeCount": 89
+      "programmeCount": 128
     },
     {
       "name": "12 канал | Омск",
@@ -5450,7 +5695,8 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
-        "12-omsk"
+        "12-omsk",
+        "5841"
       ],
       "programmeCount": 102
     },
@@ -5486,7 +5732,7 @@
       "xmltvIds": [
         "31-kanal-chelyabinsk"
       ],
-      "programmeCount": 99
+      "programmeCount": 128
     },
     {
       "name": "ОТВ | Челябинск",
@@ -5496,7 +5742,7 @@
       "xmltvIds": [
         "otv-chelyabinsk"
       ],
-      "programmeCount": 100
+      "programmeCount": 194
     },
     {
       "name": "УРАЛ1 | Челябинск",
@@ -5522,22 +5768,26 @@
       "xmltvIds": [
         "7kanal-krasnoyarsk"
       ],
-      "programmeCount": 89
+      "programmeCount": 128
     },
     {
       "name": "8 канал | Красноярск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "5825"
+      ],
       "programmeCount": 0
     },
     {
       "name": "Енисей | Красноярск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "5819"
+      ],
       "programmeCount": 0
     },
     {
@@ -5546,33 +5796,41 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5821",
         "tvk-krasnoyarsk"
       ],
-      "programmeCount": 78
+      "programmeCount": 111
     },
     {
       "name": "Прима | Красноярск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "5818",
+        "prima"
+      ],
+      "programmeCount": 137
     },
     {
       "name": "TV Губерния | Воронеж",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "tv-guberniya"
+      ],
+      "programmeCount": 139
     },
     {
       "name": "Известия | Воронеж",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "2271"
+      ],
+      "programmeCount": 143
     },
     {
       "name": "ВТК 41 Аргуст | Воронеж",
@@ -5601,9 +5859,11 @@
     {
       "name": "АТВ | Ставрополь",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "5767"
+      ],
       "programmeCount": 0
     },
     {
@@ -5748,9 +6008,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9621",
         "bst-bratsk"
       ],
-      "programmeCount": 74
+      "programmeCount": 100
     },
     {
       "name": "Башкортостан 24 | Башкортостан",
@@ -5832,7 +6093,7 @@
       "xmltvIds": [
         "vetta24"
       ],
-      "programmeCount": 71
+      "programmeCount": 119
     },
     {
       "name": "Свое | Пермь",
@@ -5850,15 +6111,18 @@
       "xmltvIds": [
         "rifey-tv"
       ],
-      "programmeCount": 57
+      "programmeCount": 117
     },
     {
       "name": "Волга | Нижний Новгород",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "2468",
+        "volga"
+      ],
+      "programmeCount": 103
     },
     {
       "name": "Волга 24 | Нижний Новгород",
@@ -5922,9 +6186,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "8kanal-ru",
         "8vladik"
       ],
-      "programmeCount": 226
+      "programmeCount": 414
     },
     {
       "name": "Губерния | Хабаровский край",
@@ -5948,9 +6213,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "7710",
         "rgvk-dagestan"
       ],
-      "programmeCount": 82
+      "programmeCount": 402
     },
     {
       "name": "Девятка | Киров",
@@ -5968,7 +6234,7 @@
       "xmltvIds": [
         "pervy-gorodskoy-kirov"
       ],
-      "programmeCount": 118
+      "programmeCount": 167
     },
     {
       "name": "Дон 24 | Ростов-на-Дону",
@@ -5992,9 +6258,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "6670",
         "evrasia"
       ],
-      "programmeCount": 121
+      "programmeCount": 170
     },
     {
       "name": "Ивановское общественное телевидение | Иваново",
@@ -6007,10 +6274,12 @@
     {
       "name": "Барс | Иваново",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "bars"
+      ],
+      "programmeCount": 222
     },
     {
       "name": "1 КБР | Нальчик",
@@ -6204,7 +6473,7 @@
       "xmltvIds": [
         "ntm"
       ],
-      "programmeCount": 380
+      "programmeCount": 443
     },
     {
       "name": "Мордовия 24 | Мордовия",
@@ -6236,9 +6505,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "5865",
         "novy-vek-tambov"
       ],
-      "programmeCount": 65
+      "programmeCount": 100
     },
     {
       "name": "ОРТ Планета | Оренбург",
@@ -6248,7 +6518,7 @@
       "xmltvIds": [
         "ort-planeta-orenburg"
       ],
-      "programmeCount": 95
+      "programmeCount": 120
     },
     {
       "name": "ОТВ | Свердловская область",
@@ -6341,17 +6611,21 @@
     {
       "name": "ОТС | Новосибирск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "ots"
+      ],
+      "programmeCount": 203
     },
     {
       "name": "НСК 49 | Новосибирск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "4625"
+      ],
       "programmeCount": 0
     },
     {
@@ -6362,7 +6636,7 @@
       "xmltvIds": [
         "8kanal-novosibirsk"
       ],
-      "programmeCount": 38
+      "programmeCount": 149
     },
     {
       "name": "Область 45 | Курганcкая область",
@@ -6492,7 +6766,7 @@
       "xmltvIds": [
         "region29"
       ],
-      "programmeCount": 108
+      "programmeCount": 224
     },
     {
       "name": "Русский Север | Вологодская область",
@@ -6518,7 +6792,7 @@
       "xmltvIds": [
         "rusj"
       ],
-      "programmeCount": 75
+      "programmeCount": 93
     },
     {
       "name": "Самара 24 | Самарская область",
@@ -6574,9 +6848,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "690",
         "sankt-peterburg"
       ],
-      "programmeCount": 125
+      "programmeCount": 391
     },
     {
       "name": "Саратов 24 | Саратовская область",
@@ -6626,7 +6901,7 @@
       "xmltvIds": [
         "trk-ryazan"
       ],
-      "programmeCount": 63
+      "programmeCount": 161
     },
     {
       "name": "Город | Рязань",
@@ -6636,7 +6911,7 @@
       "xmltvIds": [
         "gorod"
       ],
-      "programmeCount": 96
+      "programmeCount": 182
     },
     {
       "name": "ТНР24 | Нижневартовск",
@@ -6644,9 +6919,10 @@
       "matched": true,
       "matchMethod": "normalized id/name",
       "xmltvIds": [
+        "9119",
         "tnr24-nv"
       ],
-      "programmeCount": 48
+      "programmeCount": 69
     },
     {
       "name": "Самотлор | Нижневартовск",
@@ -6656,7 +6932,7 @@
       "xmltvIds": [
         "samotlor-nv"
       ],
-      "programmeCount": 75
+      "programmeCount": 100
     },
     {
       "name": "Такт 24 | Курская область",
@@ -6682,7 +6958,7 @@
       "xmltvIds": [
         "s1-surgut"
       ],
-      "programmeCount": 139
+      "programmeCount": 178
     },
     {
       "name": "Сургут 24 | Сургут",
@@ -6820,7 +7096,7 @@
       "xmltvIds": [
         "tvoya-tumen"
       ],
-      "programmeCount": 65
+      "programmeCount": 139
     },
     {
       "name": "Моя Удмуртия | Удмуртская Республика",
@@ -6841,10 +7117,12 @@
     {
       "name": "Репортер 73 | Ульяновск",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "reportior-73"
+      ],
+      "programmeCount": 122
     },
     {
       "name": "ДимГрад 24 | Ульяновск",
@@ -6857,10 +7135,13 @@
     {
       "name": "НТК | Калмыкия",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "2459",
+        "ntk-kz"
+      ],
+      "programmeCount": 212
     },
     {
       "name": "41 | Щелково",
@@ -6897,10 +7178,12 @@
     {
       "name": "Эфир | Татарстан",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "efir24-relax"
+      ],
+      "programmeCount": 119
     },
     {
       "name": "ТНВ | Татарстан",
@@ -6920,23 +7203,27 @@
       "xmltvIds": [
         "tatarstan24"
       ],
-      "programmeCount": 127
+      "programmeCount": 264
     },
     {
       "name": "ТНВ Планета | Татарстан",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "933"
+      ],
+      "programmeCount": 29
     },
     {
       "name": "TMTV | Татарстан",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "tmtv"
+      ],
+      "programmeCount": 43
     },
     {
       "name": "ЮТВ | Чувашия",
@@ -6957,10 +7244,12 @@
     {
       "name": "Юрган | Коми",
       "id": "",
-      "matched": false,
-      "matchMethod": "",
-      "xmltvIds": [],
-      "programmeCount": 0
+      "matched": true,
+      "matchMethod": "normalized id/name",
+      "xmltvIds": [
+        "yurgan"
+      ],
+      "programmeCount": 193
     },
     {
       "name": "Ямал | Ямало-Ненецкий АО",
