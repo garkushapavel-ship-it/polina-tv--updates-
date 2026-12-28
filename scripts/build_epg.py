@@ -11,6 +11,16 @@ SOURCES = [
     ("uniq-teleguide", "http://www.teleguide.info/download/new3/xmltv.xml.gz"),
     ("gabbarit-backup", "https://gabbarit.epg.one/epg_1.xml.gz"),
 ]
+# DRM-Play publishes per-provider XMLTV URLs in its public catalogue pages.
+# Discover exact URLs at build time instead of hard-coding guessed endpoints.
+DRM_PLAY_CATALOGS = [
+    ("drmplay-kbc", "https://epg1.drm-play.com/?prov=kbc"),
+    ("drmplay-cineman", "https://epg1.drm-play.com/?prov=cineman"),
+    ("drmplay-velilla", "https://epg1.drm-play.com/?prov=velilla"),
+    ("drmplay-minimax", "https://epg1.drm-play.com/?prov=minimax"),
+    ("drmplay-minimax-full", "https://epg1.drm-play.com/?prov=minimax_full"),
+    ("drmplay-catcast", "https://epg1.drm-play.com/?prov=catcast"),
+]
 OUT = Path("epg")
 OUT.mkdir(exist_ok=True)
 HEADERS = {"User-Agent": "PolinaTV-EPG-Builder/1.0"}
@@ -39,6 +49,36 @@ def local(tag):
 channels = {}
 programmes = {}
 source_report = []
+def discover_drmplay_sources():
+    """Read XMLTV URLs advertised by DRM-Play provider catalogue pages."""
+    found = []
+    for name, page_url in DRM_PLAY_CATALOGS:
+        report = {"name": name, "url": page_url, "status": "failed", "channels": 0, "programmes": 0}
+        try:
+            req = urllib.request.Request(page_url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=45) as response:
+                html = response.read().decode("utf-8", "replace")
+            candidates = re.findall(r'(?:x-tvg-url|url-tvg)\s*=\s*["\']([^"\']+)', html, flags=re.I)
+            urls = []
+            for candidate in candidates:
+                for item in re.split(r'[;,\s]+', candidate.strip()):
+                    item = item.strip().rstrip('"\'')
+                    if item.startswith(("https://", "http://")) and item not in urls:
+                        urls.append(item)
+            if not urls:
+                links = re.findall(r'href=["\']([^"\']+\.xml(?:\.gz)?(?:\?[^"\']*)?)["\']', html, flags=re.I)
+                urls = [urllib.parse.urljoin(page_url, u) for u in links]
+            if not urls:
+                raise ValueError("No XMLTV URL advertised on provider page")
+            for index, url in enumerate(urls):
+                found.append((f"{name}-{index+1}", url))
+            report.update(status="discovered", feedUrls=urls)
+        except Exception as exc:
+            report["error"] = str(exc)[:400]
+        source_report.append(report)
+    return found
+
+SOURCES = SOURCES + discover_drmplay_sources()
 for name, url in SOURCES:
     report = {"name": name, "url": url, "status": "failed", "channels": 0, "programmes": 0}
     try:
