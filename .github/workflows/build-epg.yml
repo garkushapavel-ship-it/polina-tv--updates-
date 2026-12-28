@@ -29,6 +29,26 @@ jobs:
         run: python scripts/build_epg.py
       - name: Check Russian built-in playlist coverage
         run: python scripts/check_russian_playlist_epg.py
+      - name: Protect last known good EPG from source outages
+        run: |
+          python - <<'PY'
+          import gzip, json, subprocess, xml.etree.ElementTree as ET
+          from pathlib import Path
+          baseline = "727120cababb14ec84369e004acda11dacc6fada"
+          old = json.loads(subprocess.check_output(["git", "show", f"{baseline}:epg/status.json"]))
+          new = json.loads(Path("epg/status.json").read_text(encoding="utf-8"))
+          min_channels = int(old["channelCount"] * 0.80)
+          min_programmes = int(old["programmeCount"] * 0.80)
+          print("Baseline:", old["channelCount"], "channels,", old["programmeCount"], "programmes")
+          print("Candidate:", new["channelCount"], "channels,", new["programmeCount"], "programmes")
+          if new["channelCount"] < min_channels or new["programmeCount"] < min_programmes:
+              print("Candidate EPG is incomplete; restoring the last known good publication.")
+              for path in ("epg/polina_epg.xml.gz", "epg/status.json", "epg/russian-channel-check.json"):
+                  with open(path, "wb") as out:
+                      subprocess.run(["git", "show", f"{baseline}:{path}"], stdout=out, check=True)
+          else:
+              print("Candidate passed the publication safety threshold.")
+          PY
       - name: Publish feed
         run: |
           set -euo pipefail
