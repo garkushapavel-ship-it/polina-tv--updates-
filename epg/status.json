@@ -1,56 +1,8 @@
 {
-  "generatedAt": "2026-12-28T19:16:12.581789+00:00",
-  "channelCount": 15161,
-  "programmeCount": 1282614,
+  "generatedAt": "2026-12-28T19:27:59.064469+00:00",
+  "channelCount": 14654,
+  "programmeCount": 1149777,
   "sources": [
-    {
-      "name": "drmplay-kbc",
-      "url": "https://epg1.drm-play.com/?prov=kbc",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
-    {
-      "name": "drmplay-cineman",
-      "url": "https://epg1.drm-play.com/?prov=cineman",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
-    {
-      "name": "drmplay-velilla",
-      "url": "https://epg1.drm-play.com/?prov=velilla",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
-    {
-      "name": "drmplay-minimax",
-      "url": "https://epg1.drm-play.com/?prov=minimax",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
-    {
-      "name": "drmplay-minimax-full",
-      "url": "https://epg1.drm-play.com/?prov=minimax_full",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
-    {
-      "name": "drmplay-catcast",
-      "url": "https://epg1.drm-play.com/?prov=catcast",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "No XMLTV URL advertised on provider page"
-    },
     {
       "name": "uniq-1lot",
       "url": "http://1lot.tv/epg/epg.xml",
@@ -78,10 +30,10 @@
     {
       "name": "uniq-teleguide",
       "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
-      "status": "ok",
-      "channels": 536,
-      "programmes": 156520,
-      "bytes": 4789804
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "IncompleteRead(32768 bytes read, 4757036 more expected)"
     },
     {
       "name": "gabbarit-backup",
@@ -90,6 +42,30 @@
       "channels": 0,
       "programmes": 0,
       "error": "Compressed file ended before the end-of-stream marker was reached"
+    },
+    {
+      "name": "cineman",
+      "url": "https://cineman.su/epg/epg_cineman.xml.gz",
+      "status": "ok",
+      "channels": 13,
+      "programmes": 14928,
+      "bytes": 1051568
+    },
+    {
+      "name": "minimax",
+      "url": "https://epg-mm.ga/minimax_epg.xml.gz",
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "minimax-goldline",
+      "url": "http://epg.minimax-tv.ru/gl-epg.xml",
+      "status": "ok",
+      "channels": 16,
+      "programmes": 8755,
+      "bytes": 9807244
     }
   ],
   "feedUrl": "https://raw.githubusercontent.com/garkushapavel-ship-it/polina-tv--updates-/main/epg/polina_epg.xml.gz"
