@@ -41,7 +41,7 @@ with gzip.open(FEED,"rb") as f:
         elif tag=="programme":
             cid=elem.attrib.get("channel","").strip()
             if cid: program_counts[cid]+=1
-        elem.clear()
+        if tag in ("channel", "programme"): elem.clear()
 
 by_norm={}
 for cid,data in xml_channels.items():
