@@ -9,7 +9,6 @@ SOURCES = [
     ("uniq-iptvcinema", "http://epg.iptvcinema.ru/epg.gz"),
     ("uniq-iptvx-lite", "https://iptvx.one/epg/epg_lite.xml.gz"),
     ("uniq-teleguide", "http://www.teleguide.info/download/new3/xmltv.xml.gz"),
-    ("gabbarit-main", "http://gabbarit.drm-play.com/epg_14.xml.gz"),
     ("gabbarit-backup", "https://gabbarit.epg.one/epg_1.xml.gz"),
 ]
 OUT = Path("epg")
