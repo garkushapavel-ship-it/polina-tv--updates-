@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build a merged XMLTV feed for Polina TV from public XMLTV sources."""
-import gzip, io, json, os, tarfile, urllib.request, zipfile
+import gzip, io, json, os, re, tarfile, urllib.request, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -86,7 +86,21 @@ if not channels and not programmes:
 root = ET.Element("tv", {"generator-info-name": "Polina TV EPG Builder", "generator-info-url": "https://github.com/garkushapavel-ship-it/polina-tv--updates-"})
 for cid in sorted(channels):
     root.append(channels[cid])
-for key in sorted(programmes):
+# Prioritize channels present in Polina TV's built-in Russian playlist.
+playlist_ids = set()
+try:
+    req = urllib.request.Request("https://raw.githubusercontent.com/ngrch/iptv/main/ru.m3u", headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=45) as response:
+        playlist_text = response.read().decode("utf-8-sig", "replace")
+    for line in playlist_text.splitlines():
+        if line.startswith("#EXTINF"):
+            match = re.search(r'tvg-id="([^"]+)"', line)
+            if match:
+                playlist_ids.add(match.group(1).strip())
+except Exception as exc:
+    source_report.append({"name": "polina-built-in-playlist-priority", "status": "failed", "error": str(exc)[:300]})
+
+for key in sorted(programmes, key=lambda item: (0 if item[0] in playlist_ids else 1, item[0], item[1], item[2], item[3])):
     root.append(programmes[key])
 
 xml_bytes = ET.tostring(root, encoding="utf-8", xml_declaration=True)
