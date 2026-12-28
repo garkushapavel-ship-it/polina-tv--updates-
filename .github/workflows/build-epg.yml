@@ -1,0 +1,47 @@
+name: Build Polina EPG
+on:
+  schedule:
+    - cron: "25 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_epg.py"
+      - ".github/workflows/build-epg.yml"
+permissions:
+  contents: write
+concurrency:
+  group: polina-epg-build
+  cancel-in-progress: false
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build merged XMLTV feed
+        run: python scripts/build_epg.py
+      - name: Publish feed
+        run: |
+          set -euo pipefail
+          test -s epg/polina_epg.xml.gz
+          python - <<'PY'
+          import gzip, xml.etree.ElementTree as ET
+          with gzip.open("epg/polina_epg.xml.gz", "rb") as f:
+              root = ET.parse(f).getroot()
+          assert root.tag == "tv"
+          assert root.findall("programme"), "Feed has no programmes"
+          print("Validated XMLTV:", len(root.findall("channel")), "channels,", len(root.findall("programme")), "programmes")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg/polina_epg.xml.gz epg/status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Polina TV EPG"
+            git push
+          fi
