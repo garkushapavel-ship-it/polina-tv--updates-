@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:34:15.873516+00:00",
-  "channelCount": 14654,
-  "programmeCount": 1150379,
+  "generatedAt": "2026-12-28T19:40:50.521702+00:00",
+  "channelCount": 5686,
+  "programmeCount": 709440,
   "sources": [
     {
       "name": "uniq-1lot",
@@ -14,17 +14,17 @@
     {
       "name": "uniq-iptvcinema",
       "url": "http://epg.iptvcinema.ru/epg.gz",
-      "status": "ok",
-      "channels": 11844,
-      "programmes": 469465,
-      "bytes": 33216259
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "uniq-iptvx-lite",
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
-      "channels": 0,
-      "programmes": 170920,
+      "channels": 2875,
+      "programmes": 182594,
       "bytes": 22190369
     },
     {
@@ -44,6 +44,14 @@
       "error": "Compressed file ended before the end-of-stream marker was reached"
     },
     {
+      "name": "runigma-iptv",
+      "url": "https://runigma.com.ua/EPG/IPTV/epg-iptv.xml.gz",
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "Remote end closed connection without response"
+    },
+    {
       "name": "cineman",
       "url": "https://cineman.su/epg/epg_cineman.xml.gz",
       "status": "ok",
@@ -55,8 +63,8 @@
       "name": "minimax",
       "url": "http://epg.minimax-tv.ru/minimax_epg.xml.gz",
       "status": "ok",
-      "channels": 0,
-      "programmes": 0,
+      "channels": 1,
+      "programmes": 16852,
       "bytes": 5023425
     },
     {
