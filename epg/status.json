@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-28T16:22:31.745728+00:00",
+  "channelCount": 15161,
+  "programmeCount": 1288434,
+  "sources": [
+    {
+      "name": "uniq-1lot",
+      "url": "http://1lot.tv/epg/epg.xml",
+      "status": "ok",
+      "channels": 2782,
+      "programmes": 476178,
+      "bytes": 202493601
+    },
+    {
+      "name": "uniq-iptvcinema",
+      "url": "http://epg.iptvcinema.ru/epg.gz",
+      "status": "ok",
+      "channels": 11843,
+      "programmes": 469460,
+      "bytes": 33216259
+    },
+    {
+      "name": "uniq-iptvx-lite",
+      "url": "https://iptvx.one/epg/epg_lite.xml.gz",
+      "status": "ok",
+      "channels": 0,
+      "programmes": 168860,
+      "bytes": 22066071
+    },
+    {
+      "name": "uniq-teleguide",
+      "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
+      "status": "ok",
+      "channels": 536,
+      "programmes": 173936,
+      "bytes": 5170940
+    },
+    {
+      "name": "gabbarit-main",
+      "url": "http://gabbarit.drm-play.com/epg_14.xml.gz",
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "out of memory: line 1, column 0"
+    },
+    {
+      "name": "gabbarit-backup",
+      "url": "https://gabbarit.epg.one/epg_1.xml.gz",
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "Compressed file ended before the end-of-stream marker was reached"
+    }
+  ],
+  "feedUrl": "https://raw.githubusercontent.com/garkushapavel-ship-it/polina-tv--updates-/main/epg/polina_epg.xml.gz"
+}
