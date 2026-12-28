@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T19:27:59.064469+00:00",
+  "generatedAt": "2026-12-28T19:34:15.873516+00:00",
   "channelCount": 14654,
-  "programmeCount": 1149777,
+  "programmeCount": 1150379,
   "sources": [
     {
       "name": "uniq-1lot",
@@ -24,8 +24,8 @@
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
       "channels": 0,
-      "programmes": 170318,
-      "bytes": 22167254
+      "programmes": 170920,
+      "bytes": 22190369
     },
     {
       "name": "uniq-teleguide",
@@ -53,11 +53,11 @@
     },
     {
       "name": "minimax",
-      "url": "https://epg-mm.ga/minimax_epg.xml.gz",
-      "status": "failed",
+      "url": "http://epg.minimax-tv.ru/minimax_epg.xml.gz",
+      "status": "ok",
       "channels": 0,
       "programmes": 0,
-      "error": "<urlopen error [Errno -2] Name or service not known>"
+      "bytes": 5023425
     },
     {
       "name": "minimax-goldline",
