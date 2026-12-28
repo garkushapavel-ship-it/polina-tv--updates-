@@ -11,11 +11,11 @@ SOURCES = [
     ("uniq-teleguide", "http://www.teleguide.info/download/new3/xmltv.xml.gz"),
     ("gabbarit-backup", "https://gabbarit.epg.one/epg_1.xml.gz"),
 ]
-# Verified public XMLTV feeds for cinema-channel lineups.
+# Public XMLTV feeds for cinema-channel lineups. Minimax uses its published MM/MS feed.
 # epg.drm-play.com is a catalogue/status viewer, not an XMLTV download host.
 CINEMA_SOURCES = [
     ("cineman", "https://cineman.su/epg/epg_cineman.xml.gz"),
-    ("minimax", "https://epg-mm.ga/minimax_epg.xml.gz"),
+    ("minimax", "http://epg.minimax-tv.ru/minimax_epg.xml.gz"),
     ("minimax-goldline", "http://epg.minimax-tv.ru/gl-epg.xml"),
 ]
 OUT = Path("epg")
