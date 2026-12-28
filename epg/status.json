@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T16:48:36.615517+00:00",
-  "channelCount": 15161,
-  "programmeCount": 1288434,
+  "generatedAt": "2026-12-28T16:54:00.043639+00:00",
+  "channelCount": 14625,
+  "programmeCount": 1114498,
   "sources": [
     {
       "name": "uniq-1lot",
@@ -30,18 +30,10 @@
     {
       "name": "uniq-teleguide",
       "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
-      "status": "ok",
-      "channels": 536,
-      "programmes": 173936,
-      "bytes": 5170940
-    },
-    {
-      "name": "gabbarit-main",
-      "url": "http://gabbarit.drm-play.com/epg_14.xml.gz",
       "status": "failed",
       "channels": 0,
       "programmes": 0,
-      "error": "out of memory: line 1, column 0"
+      "error": "IncompleteRead(32768 bytes read, 4757036 more expected)"
     },
     {
       "name": "gabbarit-backup",
