@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T19:52:10.406313+00:00",
-  "channelCount": 16405,
-  "programmeCount": 1685781,
+  "generatedAt": "2026-12-29T09:46:57.035741+00:00",
+  "channelCount": 16527,
+  "programmeCount": 1778696,
   "sources": [
     {
       "name": "uniq-1lot",
       "url": "http://1lot.tv/epg/epg.xml",
       "status": "ok",
-      "channels": 2781,
-      "programmes": 486311,
-      "bytes": 205532074
+      "channels": 2782,
+      "programmes": 467642,
+      "bytes": 197414915
     },
     {
       "name": "uniq-iptvcinema",
       "url": "http://epg.iptvcinema.ru/epg.gz",
       "status": "ok",
-      "channels": 11844,
-      "programmes": 469465,
-      "bytes": 33216259
+      "channels": 11964,
+      "programmes": 666170,
+      "bytes": 49473593
     },
     {
       "name": "uniq-iptvx-lite",
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
-      "channels": 0,
-      "programmes": 170920,
-      "bytes": 22190369
+      "channels": 1,
+      "programmes": 85811,
+      "bytes": 22206184
     },
     {
       "name": "uniq-teleguide",
@@ -56,16 +56,16 @@
       "url": "https://cineman.su/epg/epg_cineman.xml.gz",
       "status": "ok",
       "channels": 3,
-      "programmes": 14928,
-      "bytes": 1051568
+      "programmes": 14916,
+      "bytes": 1050303
     },
     {
       "name": "minimax",
       "url": "http://epg.minimax-tv.ru/minimax_epg.xml.gz",
-      "status": "ok",
+      "status": "failed",
       "channels": 0,
       "programmes": 0,
-      "bytes": 5023425
+      "error": "mismatched tag: line 20559, column 43"
     },
     {
       "name": "minimax-goldline",
