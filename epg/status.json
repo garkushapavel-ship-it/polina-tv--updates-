@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-29T09:46:57.035741+00:00",
-  "channelCount": 16527,
-  "programmeCount": 1778696,
+  "generatedAt": "2026-12-30T09:34:28.870082+00:00",
+  "channelCount": 17089,
+  "programmeCount": 1916147,
   "sources": [
     {
       "name": "uniq-1lot",
       "url": "http://1lot.tv/epg/epg.xml",
       "status": "ok",
-      "channels": 2782,
-      "programmes": 467642,
-      "bytes": 197414915
+      "channels": 2783,
+      "programmes": 450859,
+      "bytes": 190589789
     },
     {
       "name": "uniq-iptvcinema",
       "url": "http://epg.iptvcinema.ru/epg.gz",
       "status": "ok",
-      "channels": 11964,
-      "programmes": 666170,
-      "bytes": 49473593
+      "channels": 11982,
+      "programmes": 663960,
+      "bytes": 48891802
     },
     {
       "name": "uniq-iptvx-lite",
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
-      "channels": 1,
-      "programmes": 85811,
-      "bytes": 22206184
+      "channels": 8,
+      "programmes": 86948,
+      "bytes": 21943555
     },
     {
       "name": "uniq-teleguide",
       "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "IncompleteRead(32768 bytes read, 4757036 more expected)"
+      "status": "ok",
+      "channels": 536,
+      "programmes": 155306,
+      "bytes": 4806787
     },
     {
       "name": "gabbarit-backup",
@@ -56,16 +56,16 @@
       "url": "https://cineman.su/epg/epg_cineman.xml.gz",
       "status": "ok",
       "channels": 3,
-      "programmes": 14916,
-      "bytes": 1050303
+      "programmes": 14917,
+      "bytes": 1050034
     },
     {
       "name": "minimax",
       "url": "http://epg.minimax-tv.ru/minimax_epg.xml.gz",
-      "status": "failed",
+      "status": "ok",
       "channels": 0,
       "programmes": 0,
-      "error": "mismatched tag: line 20559, column 43"
+      "bytes": 5009751
     },
     {
       "name": "minimax-goldline",
@@ -73,7 +73,7 @@
       "status": "ok",
       "channels": 16,
       "programmes": 8755,
-      "bytes": 9807244
+      "bytes": 9805192
     }
   ],
   "feedUrl": "https://raw.githubusercontent.com/garkushapavel-ship-it/polina-tv--updates-/main/epg/polina_epg.xml.gz"
