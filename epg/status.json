@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-30T09:34:28.870082+00:00",
-  "channelCount": 17089,
-  "programmeCount": 1916147,
+  "generatedAt": "2026-12-31T09:38:08.281625+00:00",
+  "channelCount": 16592,
+  "programmeCount": 1737410,
   "sources": [
     {
       "name": "uniq-1lot",
       "url": "http://1lot.tv/epg/epg.xml",
       "status": "ok",
       "channels": 2783,
-      "programmes": 450859,
-      "bytes": 190589789
+      "programmes": 452900,
+      "bytes": 189717561
     },
     {
       "name": "uniq-iptvcinema",
       "url": "http://epg.iptvcinema.ru/epg.gz",
       "status": "ok",
-      "channels": 11982,
-      "programmes": 663960,
-      "bytes": 48891802
+      "channels": 12029,
+      "programmes": 646213,
+      "bytes": 46939140
     },
     {
       "name": "uniq-iptvx-lite",
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
-      "channels": 8,
-      "programmes": 86948,
-      "bytes": 21943555
+      "channels": 0,
+      "programmes": 79247,
+      "bytes": 20056765
     },
     {
       "name": "uniq-teleguide",
       "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
-      "status": "ok",
-      "channels": 536,
-      "programmes": 155306,
-      "bytes": 4806787
+      "status": "failed",
+      "channels": 0,
+      "programmes": 0,
+      "error": "IncompleteRead(32768 bytes read, 4834160 more expected)"
     },
     {
       "name": "gabbarit-backup",
@@ -56,8 +56,8 @@
       "url": "https://cineman.su/epg/epg_cineman.xml.gz",
       "status": "ok",
       "channels": 3,
-      "programmes": 14917,
-      "bytes": 1050034
+      "programmes": 14893,
+      "bytes": 1049402
     },
     {
       "name": "minimax",
@@ -65,7 +65,7 @@
       "status": "ok",
       "channels": 0,
       "programmes": 0,
-      "bytes": 5009751
+      "bytes": 5010964
     },
     {
       "name": "minimax-goldline",
@@ -73,7 +73,7 @@
       "status": "ok",
       "channels": 16,
       "programmes": 8755,
-      "bytes": 9805192
+      "bytes": 9801065
     }
   ],
   "feedUrl": "https://raw.githubusercontent.com/garkushapavel-ship-it/polina-tv--updates-/main/epg/polina_epg.xml.gz"
