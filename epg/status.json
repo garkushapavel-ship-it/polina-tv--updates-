@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-31T09:38:08.281625+00:00",
-  "channelCount": 16592,
-  "programmeCount": 1737410,
+  "generatedAt": "2027-01-02T09:21:46.125954+00:00",
+  "channelCount": 17145,
+  "programmeCount": 1872844,
   "sources": [
     {
       "name": "uniq-1lot",
       "url": "http://1lot.tv/epg/epg.xml",
       "status": "ok",
-      "channels": 2783,
-      "programmes": 452900,
-      "bytes": 189717561
+      "channels": 2779,
+      "programmes": 394733,
+      "bytes": 161101796
     },
     {
       "name": "uniq-iptvcinema",
       "url": "http://epg.iptvcinema.ru/epg.gz",
       "status": "ok",
-      "channels": 12029,
-      "programmes": 646213,
-      "bytes": 46939140
+      "channels": 12050,
+      "programmes": 656267,
+      "bytes": 48587436
     },
     {
       "name": "uniq-iptvx-lite",
       "url": "https://iptvx.one/epg/epg_lite.xml.gz",
       "status": "ok",
       "channels": 0,
-      "programmes": 79247,
-      "bytes": 20056765
+      "programmes": 106657,
+      "bytes": 20288862
     },
     {
       "name": "uniq-teleguide",
       "url": "http://www.teleguide.info/download/new3/xmltv.xml.gz",
-      "status": "failed",
-      "channels": 0,
-      "programmes": 0,
-      "error": "IncompleteRead(32768 bytes read, 4834160 more expected)"
+      "status": "ok",
+      "channels": 536,
+      "programmes": 155990,
+      "bytes": 4910929
     },
     {
       "name": "gabbarit-backup",
@@ -56,16 +56,16 @@
       "url": "https://cineman.su/epg/epg_cineman.xml.gz",
       "status": "ok",
       "channels": 3,
-      "programmes": 14893,
-      "bytes": 1049402
+      "programmes": 14955,
+      "bytes": 1049892
     },
     {
       "name": "minimax",
       "url": "http://epg.minimax-tv.ru/minimax_epg.xml.gz",
       "status": "ok",
       "channels": 0,
-      "programmes": 0,
-      "bytes": 5010964
+      "programmes": 85,
+      "bytes": 5014231
     },
     {
       "name": "minimax-goldline",
